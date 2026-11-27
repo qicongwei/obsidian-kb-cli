@@ -1,0 +1,5 @@
+# 主流程只用标准库；以下四个仅在 kb_digest.py 解析文档时需要
+pypdf>=3.0
+python-docx>=1.0
+openpyxl>=3.1
+python-pptx>=0.6

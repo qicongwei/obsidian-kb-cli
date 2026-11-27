@@ -1,0 +1,2 @@
+PEP 8 命名约定
+变量与函数用 snake_case，类用 CapWords，常量用 UPPER_CASE。

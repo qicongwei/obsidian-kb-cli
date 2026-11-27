@@ -1,0 +1,17 @@
+# 运行产物
+_kb_lists/
+__pycache__/
+*.py[cod]
+
+# 示例库中的临时文件
+vault/.obsidian/workspace*.json
+vault/.trash/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
